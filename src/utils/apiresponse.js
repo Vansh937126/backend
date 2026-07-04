@@ -12,3 +12,4 @@ class apiresponse {
         this.success = success;
         this.res = res;
     }
+}
